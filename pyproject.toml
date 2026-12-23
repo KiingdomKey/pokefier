@@ -1,0 +1,28 @@
+[project]
+name = "pokefier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KiingdomKey", email = "allthegoodemailshavebeentaken1@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "info-nce-pytorch>=0.1.4",
+    "kagglehub>=1.0.4",
+    "lightning>=2.6.6",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "torch>=2.16.0",
+    "torchinfo>=1.8.0",
+    "torchview>=0.2.7",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+pokefier = "pokefier:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
